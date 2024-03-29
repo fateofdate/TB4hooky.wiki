@@ -1,4 +1,4 @@
-### [netLoader](https://github.com/fateofdate/TB4hooky/tree/main/TB4hooky/netLoader)
+### [netLoader]
 > 负责远程导入和网络交互的组件包
 ##### 基类
 
@@ -56,7 +56,7 @@
 
 
 
-### [netLoader.AdapterConnectionRemote][https://github.com/fateofdate/TB4hooky/blob/main/TB4hooky/netLoader/AdapterConnectionRemote.py]
+### [netLoader.AdapterConnectionRemote]
 
 > **Code source: [TB4hooky/netLoader/AdapterConnectionRemote.py][https://github.com/fateofdate/TB4hooky/blob/main/TB4hooky/netLoader/AdapterConnectionRemote.py]**
 
@@ -77,8 +77,7 @@
 
 
 
-### [netLoader.DaynamicImport][https://github.com/fateofdate/TB4hooky/blob/main/TB4hooky/netLoader/DaynamicImport.py]
-
+### [netLoader.DaynamicImport]
 > **Code source: [TB4hook/netLoader/DaynamicImport][https://github.com/fateofdate/TB4hooky/blob/main/TB4hooky/netLoader/DaynamicImport.py]**
 
 
@@ -97,8 +96,7 @@
 >
 > 从```sys.metapath```中卸载指定远程服务器
 
-### [hooky][https://github.com/fateofdate/TB4hooky/tree/main/TB4hooky/hooky]
-
+### [hooky]
 > 主要HOOK 逻辑实现
 
 ##### 基类
@@ -126,8 +124,7 @@
 >
 > 用于交换```_f```和```_hook_obj```的```co_code```属性
 
-### [hooky.Hooker.CodeHooker][https://github.com/fateofdate/TB4hooky/blob/main/TB4hooky/hooky/Hooker.py]
-
+### [hooky.Hooker.CodeHooker]
 * ```class``` **CodeHooker**
 
 > HOOK的核心类， 当我们需要在远程端调用的时候需要对函数进行序列化时可以使用```serialize_init(cls, func)-> CodeHooker```获得用于序列化函数的对象
@@ -192,8 +189,7 @@
 >
 > **返回值**: 序列化后的字符串
 
-### [hooky.Hooker.InstanceHooker][https://github.com/fateofdate/TB4hooky/blob/main/TB4hooky/hooky/Hooker.py]
-
+### [hooky.Hooker.InstanceHooker]
 * ```class``` **InstanceHooker**
 
 > 实例方法的hooker
