@@ -1,7 +1,7 @@
 ### [netLoader](https://github.com/fateofdate/TB4hooky/tree/main/TB4hooky/netLoader)
 > 负责远程导入和网络交互的组件集合
-##### 抽象基类
-* ```abstract class```  **BaseConnection**
+##### 基类
+* ```class```  **BaseConnection**
 >**Code source:**  [TB4hooky/netLoader/RemoteControl.py](https://github.com/fateofdate/TB4hooky/blob/main/TB4hooky/netLoader/RemoteControl.py)
 > * **instance method** ```__init__()->None``` 
 > 初始化方法，实现的时候需要重写方法可以初始化一些，有关远程调用的对象
@@ -23,3 +23,4 @@
 > BaseConnection的子类需要实现此方法，用于获取远程函数信息.
 >  
 > * **instance method** ```get_remote_package(self, remote_addr: str, *args, **kwargs)->str```
+> BaseConnection的子类需要实现此方法，用于获取远程包信息.
